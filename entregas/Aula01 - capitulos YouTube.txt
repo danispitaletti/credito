@@ -1,5 +1,5 @@
 TÍTULO
-Aula 01 — A blockchain no lugar do banco | Finanças descentralizadas
+O que é Blockchain? Como Tirar o Banco do Meio do Seu Dinheiro | Aula 01
 
 DESCRIÇÃO
 Aula gratuita: por que o banco fica no meio do seu dinheiro, como o governo vigia por ele, e como a blockchain ocupa esse lugar, com regras iguais para todo mundo, sem intermediário.
@@ -25,3 +25,7 @@ Próxima aula: senhas e carteiras.
 
 CONFIGURAÇÃO
 Público · Educação · Não é conteúdo para crianças
+
+TAGS: o que é blockchain, blockchain, blockchain explicado, como funciona a blockchain, bitcoin, o que é bitcoin, finanças descentralizadas, defi, defi para iniciantes, autocustódia, carteira de bitcoin, chave privada, contratos inteligentes, ethereum, liquid network, criptomoedas para iniciantes, tirar dinheiro do banco, aula gratuita blockchain
+HASHTAGS: #blockchain #bitcoin #defi #financasdescentralizadas #criptomoedas #autocustodia
+Agendado pelo Metricool para 06/12/2026 19:20 (São Paulo).
