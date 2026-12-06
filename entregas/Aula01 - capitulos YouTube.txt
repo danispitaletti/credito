@@ -7,21 +7,19 @@ Aula gratuita: por que o banco fica no meio do seu dinheiro, como o governo vigi
 0:00 Abertura
 0:10 Quem fica no meio do seu dinheiro
 0:26 O que o banco faz no meio
-0:59 O banco como ponto de vigilância
-1:37 Tirar o banco do meio
-1:51 Como nasceu o Bitcoin
-2:23 Duas redes: Liquid e Ethereum
-2:50 A blockchain no lugar do banco
-3:23 Exemplo: a máquina de refrigerante
-3:33 Onde fica a blockchain
-3:47 Segurança e criptografia
-4:05 Por que é tão difícil alterar
-4:46 As três forças da segurança
-5:08 O armário de gavetinhas (carteiras)
-5:53 Igual a mandar um Pix
-6:16 O contrato inteligente
-6:41 O que a gente tira disso
-7:08 Resumo e próxima aula
+0:49 O banco como ponto de vigilância
+1:13 Tirar o banco do meio
+1:27 Como nasceu o Bitcoin e a blockchain
+1:53 A blockchain no lugar do banco
+2:24 Exemplo: a máquina de refrigerante
+2:34 Onde fica a blockchain
+2:48 Segurança e criptografia
+3:05 Por que é tão difícil alterar
+3:47 O armário de gavetinhas (carteiras)
+4:27 Igual a mandar um Pix
+4:50 O que a gente tira disso
+5:25 As redes que vamos aprender: Liquid e Ethereum
+5:51 Próxima aula: senhas e carteiras
 
 Próxima aula: senhas e carteiras.
 
