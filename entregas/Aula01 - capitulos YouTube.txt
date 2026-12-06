@@ -1,6 +1,9 @@
-Aula 01 — Finanças descentralizadas: a blockchain no lugar do banco
+TÍTULO
+Aula 01 — A blockchain no lugar do banco | Finanças descentralizadas
 
-Capítulos (cole na descrição do YouTube):
+DESCRIÇÃO
+Aula gratuita: por que o banco fica no meio do seu dinheiro, como o governo vigia por ele, e como a blockchain ocupa esse lugar, com regras iguais para todo mundo, sem intermediário.
+
 0:00 Abertura
 0:10 Quem fica no meio do seu dinheiro
 0:26 O que o banco faz no meio
@@ -19,3 +22,8 @@ Capítulos (cole na descrição do YouTube):
 6:16 O contrato inteligente
 6:41 O que a gente tira disso
 7:08 Resumo e próxima aula
+
+Próxima aula: senhas e carteiras.
+
+CONFIGURAÇÃO
+Público · Educação · Não é conteúdo para crianças
