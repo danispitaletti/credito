@@ -23,7 +23,10 @@ Script: `scripts/vinci.py`, nesta pasta (o caminho aparece quando a skill é car
 3. **O último item vira ponte para a oferta** (ex.: urgência real → "e essa aqui é muito real").
 4. **CTA:** "Comenta PALAVRA que eu te mando o link." (Regra da Dani: todo comentário é respondido no direct.)
 
-## Orientação de gravação para a Dani
+## Vídeo gerado no HeyGen (avatar da Dani)
+Quando o vídeo for feito pelo HeyGen em vez de gravado, ler **`HEYGEN.md`** (nesta pasta): tabela de posições, cenários, ângulos e gestos de cada bloco, um vídeo do HeyGen por bloco, e o comando `juntar` para emendar. Depois segue o passo a passo abaixo normalmente.
+
+## Orientação de gravação para a Dani (quando ela mesma grava)
 - Um objeto ligado ao tema para o gancho e o CTA (ex.: ampulheta para prazo).
 - Grave cada item num ângulo ou canto diferente (plano médio, mais perto de lado, outra parede).
 - Ao dizer o número do item, mostre com os dedos. Faça alguns gestos para a câmera (viram punch-in).
@@ -31,6 +34,7 @@ Script: `scripts/vinci.py`, nesta pasta (o caminho aparece quando a skill é car
 ## Passo a passo da edição
 Pasta de trabalho: `W=$(mktemp -d /tmp/vinci.XXXXXX)`. S = caminho de `scripts/vinci.py`.
 
+0. **Se veio do HeyGen:** emendar os blocos primeiro — `python3 $S juntar $W/bruto.mp4 bloco01.mp4 bloco02.mp4 …`.
 1. **Transcrever o bruto:** `python3 $S transcrever BRUTO.mp4 $W/bruto.json`.
 2. **Escolher os trechos:** ler a transcrição. Ficar com a **melhor tentativa de cada frase** (cortar repetições, autocorreções, "éé", respirações). Escrever `$W/cortes.json` como `[[ini,fim],…]` em segundos, com ~0,05 s de folga em cada ponta. Depois: `python3 $S cortar BRUTO.mp4 $W/cortes.json $W/corte.mp4`.
 3. **Transcrever o corte:** `python3 $S transcrever $W/corte.mp4 $W/palavras.json`. **Corrigir no JSON** os nomes que o Whisper erra (DeFi, Bitcoin, USDT, OKX, Kiwify, defibit, nomes de pessoas) sem mudar os tempos.

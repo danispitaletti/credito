@@ -4,6 +4,7 @@
   python3 vinci.py transcrever VIDEO palavras.json      # fala com o tempo de cada palavra
   python3 vinci.py cortar VIDEO cortes.json corte.mp4   # mantém só os trechos [ini,fim] de cortes.json
   python3 vinci.py montar corte.mp4 palavras.json plano.json final.mp4
+  python3 vinci.py juntar bruto.mp4 bloco01.mp4 bloco02.mp4 ...   # emenda os blocos do HeyGen (1080x1920, 30 fps)
 
 plano.json (todos os campos são opcionais, menos nada):
 {
@@ -57,6 +58,19 @@ def cortar(video, cortes_json, saida):
     fg = v + au + f"{cc}concat=n={len(cortes)}:v=1:a=1[v][a]"
     sh(["ffmpeg", "-loglevel", "error", "-y", "-i", video, "-filter_complex", fg, "-map", "[v]", "-map", "[a]",
         "-r", str(FPS), "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", "-c:a", "aac", "-b:a", "192k", saida])
+
+# ---------- juntar (blocos do HeyGen) ----------
+def juntar(saida, *blocos_mp4):
+    ins, fg = [], []
+    for i, b in enumerate(blocos_mp4):
+        ins += ["-i", b]
+        fg.append(f"[{i}:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,fps={FPS}[v{i}];"
+                  f"[{i}:a]aresample=48000,aformat=channel_layouts=mono[a{i}]")
+    cc = "".join(f"[v{i}][a{i}]" for i in range(len(blocos_mp4)))
+    fg.append(f"{cc}concat=n={len(blocos_mp4)}:v=1:a=1[v][a]")
+    sh(["ffmpeg", "-loglevel", "error", "-y", *ins, "-filter_complex", ";".join(fg), "-map", "[v]", "-map", "[a]",
+        "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", "-c:a", "aac", "-b:a", "192k", saida])
+    print("pronto:", saida)
 
 # ---------- 3. montar ----------
 def blocos(palavras, max_pal=4, max_dur=1.4):
@@ -155,4 +169,4 @@ def montar(video, palavras_json, plano_json, saida):
 
 if __name__ == "__main__":
     cmd, *a = sys.argv[1:]
-    {"transcrever": transcrever, "cortar": cortar, "montar": montar}[cmd](*a)
+    {"transcrever": transcrever, "cortar": cortar, "montar": montar, "juntar": juntar}[cmd](*a)
