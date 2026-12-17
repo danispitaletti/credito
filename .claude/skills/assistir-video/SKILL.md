@@ -9,9 +9,11 @@ Foco: o CONTEÚDO (o que o vídeo ensina, para a Dani aplicar). Não analisar ed
 
 ## 1. Rodar o script
 
+O script fica em `scripts/assistir.sh`, dentro da pasta desta skill (o caminho da pasta aparece quando a skill é carregada).
+
 ```bash
 WORK=$(mktemp -d /tmp/assistir-video.XXXXXX)
-bash .claude/skills/assistir-video/scripts/assistir.sh "<link ou caminho do arquivo>" "$WORK" 10
+bash "<pasta desta skill>/scripts/assistir.sh" "<link ou caminho do arquivo>" "$WORK" 10
 ```
 
 O script instala o que faltar (ffmpeg, yt-dlp, faster-whisper — o Whisper local e gratuito), baixa o vídeo, gera
