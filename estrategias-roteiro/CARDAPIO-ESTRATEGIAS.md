@@ -14,6 +14,15 @@ Não misturar. Cada estratégia é uma. Toda estratégia nova aprendida entra ne
    - rosto da Dani com expressão forte, em cenário novo (Tay);
    - rosto de famoso da história (Tay);
    - objeto em close: celular com a carteira, dinheiro, Ledger.
+3b. GANCHO VISUAL DE ENTRADA (o primeiro quadro e os 3 primeiros segundos), pedido forte da Dani em 18/12: hoje o Instagram dela está todo com a mesma cara, com a mesma foto de entrada. Daqui em diante cada vídeo começa com uma entrada DIFERENTE da dos últimos 9 posts (uma linha inteira do feed). Opções para rodar:
+   - famoso ou print da notícia em tela cheia, e a Dani entra depois;
+   - close de objeto em movimento (celular abrindo a carteira, nota de real, Ledger);
+   - cena vista de cima (zenital) ou em primeira pessoa (POV);
+   - a Dani entrando em cena (pela porta, chegando perto da câmera);
+   - a Dani em plano bem fechado no rosto, com expressão forte;
+   - texto grande na tela preta com a tese (cartão);
+   - cenário novo (rua, carro, cozinha, escritório), nunca a poltrona de sempre.
+   O roteiro diz qual entrada usou, e o Roteirista guarda a lista das últimas 9 para não repetir.
 4. Os 3 primeiros segundos: a tese ou o gancho na primeira palavra, sem "oi", sem respiro.
 5. Uma vez por mês, comparar cada estratégia pela média do próprio mês no Metricool (views, compartilhamentos, salvos). Usar mais a que funciona. A estratégia que tiver 3 vídeos seguidos abaixo da média descansa.
 6. A Dani não grava: o avatar dela no HeyGen fala. O roteiro sai com cada bloco marcado por tom: 🟡 entusiasmo, 🔵 sóbrio, 🔴 urgência.
