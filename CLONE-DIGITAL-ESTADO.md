@@ -42,3 +42,9 @@ Fontes:
 - `campanhas\ROTEIROS-HEYGEN-02-11.md` — 10 roteiros "Camada Financeira Secreta" (roteiro 1 aguardando áudio).
 - `campanhas\ROTEIROS-VIDEO-BLOQUEIO-03-11.md` — 3 roteiros de bloqueio, versão final v4 (56–59 s).
 - Nota do cofre: `COFRE\50-PROJETOS\dani-defibit-conteudo.md`.
+
+## 7. Clone no Kairogen (18/12/2026)
+- Motivo: créditos do HeyGen acabaram (plano Pro, 24 créditos restantes, renovação 02/12/2027).
+- **Fotos aprovadas pela Dani (cabelo curto, poltrona):** blusa marrom sala clara, camisa branca corpo real, camisa branca padrão, terninho preto, suéter creme. Fora: blazer caramelo (mesa) e os quadros dos gêmeos (cabelo comprido).
+- **Voz:** 44 s de voz real extraída dos vídeos dos gêmeos "dani twin original" e "Dani twin v6".
+- Pendente: ferramentas de personagem/voz/vídeo do Kairogen estavam bloqueadas nesta conversa; criar numa conversa nova ou no app.
